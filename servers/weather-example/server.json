@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-16/server.schema.json",
+  "name": "io.github.redkcopilotbusiness/weather-server",
+  "description": "Weather data MCP server providing current conditions and forecasts",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "example-weather-mcp-server",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "author": {
+    "name": "Your Name",
+    "email": "your.email@example.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/redkcopilotbusiness/mcp-registry",
+  "source": {
+    "type": "git",
+    "url": "https://github.com/redkcopilotbusiness/mcp-registry.git"
+  },
+  "keywords": ["weather", "mcp", "server", "forecast", "climate"]
+}
