@@ -43,4 +43,4 @@ build/
 *.bak
 
 # MCP Publisher temporary files
-.mcp-*
+.mcp-*.mcpregistry_*
