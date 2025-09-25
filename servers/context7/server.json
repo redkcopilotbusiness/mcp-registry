@@ -28,5 +28,12 @@
     "repository": "https://github.com/upstash/context7",
     "documentation": "https://github.com/upstash/context7#readme"
   },
-  "keywords": ["mcp", "server", "context7", "documentation", "code-examples", "upstash"]
+  "keywords": [
+    "mcp",
+    "server",
+    "context7",
+    "documentation",
+    "code-examples",
+    "upstash"
+  ]
 }

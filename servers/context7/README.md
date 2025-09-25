@@ -5,17 +5,20 @@
 ## 📦 Installation
 
 ### Quick Start
+
 ```bash
 npx -y @upstash/context7-mcp
 ```
 
 ### Global Installation
+
 ```bash
 npm install -g @upstash/context7-mcp
 context7-mcp
 ```
 
 ### Docker
+
 ```bash
 docker run --rm -it node:18-alpine sh -c "npm install -g @upstash/context7-mcp && context7-mcp"
 ```
@@ -25,6 +28,7 @@ docker run --rm -it node:18-alpine sh -c "npm install -g @upstash/context7-mcp &
 Add to your MCP client configuration:
 
 ### Claude Desktop
+
 ```json
 {
   "mcpServers": {
@@ -37,11 +41,12 @@ Add to your MCP client configuration:
 ```
 
 ### With API Key (if required)
+
 ```json
 {
   "mcpServers": {
     "context7": {
-      "command": "npx", 
+      "command": "npx",
       "args": ["-y", "@upstash/context7-mcp", "--api-key", "YOUR_API_KEY"]
     }
   }

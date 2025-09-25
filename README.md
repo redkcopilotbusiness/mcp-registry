@@ -6,7 +6,7 @@ This repository serves as a **curated catalog and reference collection** of publ
 
 - **🔍 Discovery**: Find and explore public MCP servers
 - **📋 Standardized Configs**: server.json files following MCP schema
-- **📖 Documentation**: Installation guides and usage examples  
+- **📖 Documentation**: Installation guides and usage examples
 - **🔗 Source Links**: Direct links to original repositories and packages
 - **✅ Validation**: Schema-validated configurations
 
@@ -54,16 +54,20 @@ mcp-registry/
 ## � **How to Use Servers from This Catalog**
 
 ### **Browse Available Servers**
+
 Each server has its own directory in `servers/` with:
+
 - `server.json` - Standardized configuration and metadata
 - Installation instructions and source links
 
 ### **Install a Server**
+
 1. **Browse the catalog**: Check `servers/` directory
-2. **Get installation details**: Read the `server.json` file  
+2. **Get installation details**: Read the `server.json` file
 3. **Install directly**: Use the package identifier from the config
 
 #### **Example: Installing Context7**
+
 ```bash
 # From the server.json, get the npm package identifier
 npx -y @upstash/context7-mcp
@@ -73,7 +77,9 @@ npm install -g @upstash/context7-mcp
 ```
 
 ### **Add to Your MCP Client**
+
 Use the transport information from `server.json`:
+
 ```json
 {
   "mcpServers": {
@@ -88,6 +94,7 @@ Use the transport information from `server.json`:
 ## � **Available Servers**
 
 ### **Context7** - Documentation & Code Examples
+
 - **Package**: `@upstash/context7-mcp`
 - **Description**: Up-to-date documentation and code examples for accurate code generation
 - **Install**: `npx -y @upstash/context7-mcp`
@@ -95,13 +102,14 @@ Use the transport information from `server.json`:
 - **Config**: [⚙️ server.json](servers/context7/server.json)
 
 ### **Weather Example** - Template Server
+
 - **Description**: Example weather server template
 - **Guide**: [📖 Template Guide](servers/weather-example/)
 - **Config**: [⚙️ server.json](servers/weather-example/server.json)
 
 ---
 
-*Want to add a server? Use `./add-server.sh` or submit a PR!*
+_Want to add a server? Use `./add-server.sh` or submit a PR!_
 
 ### NPM Packages
 
@@ -171,11 +179,13 @@ Each `server.json` file follows the MCP server schema:
 Want to add an MCP server to this catalog? Here's how:
 
 ### **Option 1: Quick Add Script**
+
 ```bash
 ./add-server.sh your-server-name
 ```
 
 ### **Option 2: Manual Setup**
+
 1. **Create server directory**: `servers/your-server-name/`
 2. **Add configuration**: Create `server.json` with server details
 3. **Add documentation**: Create `README.md` with installation guide
@@ -183,6 +193,7 @@ Want to add an MCP server to this catalog? Here's how:
 5. **Submit PR**: Create pull request with your changes
 
 ### **Schema Requirements**
+
 - Valid JSON schema according to MCP specification
 - Required fields: `name`, `description`, `author`, `transport`
 - Optional: `homepage`, `repository`, `originalSource`

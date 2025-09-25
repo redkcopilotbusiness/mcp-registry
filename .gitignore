@@ -43,4 +43,8 @@ build/
 *.bak
 
 # MCP Publisher temporary files
-.mcp-*.mcpregistry_*
+.mcp-*
+.mcpregistry_*
+
+# GitHub workflows (due to OAuth scope limitations)
+.github/workflows/validate-catalog.yml
